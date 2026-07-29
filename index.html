@@ -534,17 +534,23 @@
   .plant-plate-frame{
     position:relative;
     width:100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: auto;
+    min-height: 200px;
+    max-height: 480px;
     overflow:hidden;
     border-radius: 2px;
     background:
       linear-gradient(135deg, rgba(166,124,61,0.08), transparent 60%),
       var(--bg);
     border: 1px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:center;
   }
   .plant-plate-frame img{
-    width:100%; height:100%;
-    object-fit:cover;
+    width:100%; height:auto;
+    max-height: 460px;
+    object-fit:contain;
     display:block;
     filter: sepia(0.18) saturate(0.92);
     opacity:0;
@@ -3857,7 +3863,9 @@ async function fetchWikidataThumbnail(term){
 // filename just fails to load and hides gracefully — never shows the wrong
 // image — so this is strictly safer than leaving any of them to search.
 const MANUAL_IMAGE_OVERRIDES = {
-  angelite: { file: 'Angelit, anhydryt, celestyt - Lima, Peru..jpg', label: 'Angelite (blue anhydrite), Lima, Peru (Wikimedia Commons)' }
+  angelite: { file: 'Angelit, anhydryt, celestyt - Lima, Peru..jpg', label: 'Angelite (blue anhydrite), Lima, Peru (Wikimedia Commons)' },
+  animal_chimera: { file: 'Chimera Apulian red-figure dish Louvre K362.jpg', label: 'Chimera mythological beast, Apulian red-figure dish (Wikimedia Commons)' },
+  chimera: { file: 'Chimera Apulian red-figure dish Louvre K362.jpg', label: 'Chimera mythological beast, Apulian red-figure dish (Wikimedia Commons)' }
 };
 
 function manualOverrideImage(id){
