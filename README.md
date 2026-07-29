@@ -6,7 +6,6 @@
 
 [![PWA Ready](https://img.shields.io/badge/PWA-Ready-%23A67C3D?style=flat-square)](https://dfislayer.github.io/codex-concordance/)
 [![Offline](https://img.shields.io/badge/Works-Offline-%236E8B5C?style=flat-square)](#)
-[![License](https://img.shields.io/badge/License-MIT-%23B8AD93?style=flat-square)](#)
 
 ---
 
@@ -78,10 +77,6 @@ Reference images are fetched live from Wikipedia / Wikimedia Commons and remain 
 ### 🤝 Contributing
 
 Found a mismatched image (like Chimera showing a rose) or a cropping issue? Open an issue or PR. Manual overrides live in `MANUAL_IMAGE_OVERRIDES` in `index.html`.
-
-### 📜 License
-
-MIT — Use freely, respect closed traditions.
 
 ---
 
